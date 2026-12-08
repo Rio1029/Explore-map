@@ -568,6 +568,8 @@ class MaSlam:
             from ma_slam.observation import create_observation_database
             self.observation_db = create_observation_database(
                 os.path.join(output_dir, 'reobserve'), self.cfg)
+            if hasattr(self.observation_db, "set_sensor") and "depth" in mode:
+                self.observation_db.set_sensor(intrinsics, depth_scale, depth_max)
         if self.cfg["Loop"].get("debug_coloc") and self.cfg["Loop"]["enable"]:
             self._coloc_dir = os.path.join(output_dir, "coloc")
             os.makedirs(self._coloc_dir, exist_ok=True)

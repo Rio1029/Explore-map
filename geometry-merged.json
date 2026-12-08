@@ -1,0 +1,15 @@
+{
+  "geometry_v2": {
+    "use_visibility": true,
+    "aggregation": "share",
+    "gate_semantics": true,
+    "use_history_c": true,
+    "n_min": 2,
+    "bad_threshold": 0.5,
+    "p_bad": 0.10,
+    "p_new": 0.30,
+    "min_cluster": 5,
+    "hit_weight": 0.5,
+    "visibility": {"band": 0.10, "through": 0.03, "res_scale": 0.03, "through_scale": 0.3, "max_depth": 6.0}
+  }
+}

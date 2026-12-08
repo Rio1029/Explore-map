@@ -40,3 +40,8 @@ venv/
 *.sqlite3-shm
 /dist/
 /build/
+
+# Local run outputs and lab notes
+runs/
+instruction.md
+reports/
